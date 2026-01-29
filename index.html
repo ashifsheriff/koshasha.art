@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kosha Shah</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav-left">
+      <a href="#about">About</a>
+      <a href="work.html">Work</a>
+    </nav>
+    <a href="index.html" class="logo-link">
+      <div class="logo">KOSHA SHAH</div>
+    </a>
+    <nav class="nav-right">
+      <a href="shop.html">Shop</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section id="about" class="about-section-split">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>I am a potter from Bangalore. Each and every one of these pieces are hand crafted by me in my home studio. My
+          journey with clay has taken me to studios across the country, from Claystation in Bangalore to Cold Mountain
+          Studio in Dharamshala. These experiences have shaped my craft and my connection to the earth.</p>
+      </div>
+      <div class="about-image">
+        <img src="Images/hero-image.jpg" alt="Hands shaping pottery on a wheel">
+      </div>
+    </section>
+
+    <section class="training-section">
+      <h3>My Training</h3>
+      <div class="training-grid">
+        <div class="training-card">
+          <div class="training-image Placeholder">
+            <img src="https://placehold.co/600x400/e0e0e0/8d99ae?text=Claystation" alt="Claystation Studio">
+          </div>
+          <h4>Claystation</h4>
+          <p>Started my journey at Claystation, Bangalore. A creative hub founded by Ganesan Manickvasagam, it provided
+            the perfect environment to learn the fundamentals of wheel throwing and hand-building, sparking my lifelong
+            passion for clay.</p>
+        </div>
+        <div class="training-card">
+          <div class="training-image Placeholder">
+            <img src="https://placehold.co/600x400/e0e0e0/8d99ae?text=Cold+Mountain" alt="Cold Mountain Studio">
+          </div>
+          <h4>Cold Mountain Studio</h4>
+          <p>Trained at Cold Mountain Studio in Dharamshala, nestled in the Himalayas. This serene studio is a known
+            center for pottery, where I honed my skills in a focused, meditative environment, surrounded by the
+            inspiring beauty of the mountains.</p>
+        </div>
+        <div class="training-card">
+          <div class="training-image Placeholder">
+            <img src="https://placehold.co/600x400/e0e0e0/8d99ae?text=Atelier+Lalmiti" alt="Atelier Lalmiti">
+          </div>
+          <h4>Atelier Lalmiti</h4>
+          <p>Furthered my craft at Atelier Lālmitti in Andretta, Himachal Pradesh. Founded by ceramic artists Élodie
+            Alexandre and Reyaz Badaruddin, the studio (meaning 'Red Clay') was where I explored advanced techniques and
+            surface decoration.</p>
+        </div>
+        <div class="training-card">
+          <div class="training-image Placeholder">
+            <img src="https://placehold.co/600x400/e0e0e0/8d99ae?text=Amrita+Dhavan" alt="Amrita Dhavan">
+          </div>
+          <h4>Amrita Dhavan</h4>
+          <p>Mentored by Amrita Dhavan, a renowned ceramic artist trained at Delhi Pottery and Golden Bridge Pottery.
+            Her guidance was instrumental in refining my artistic voice and understanding the nuances of stoneware and
+            glazes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Get in Touch</h2>
+      <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/" target="_blank" rel="noreferrer">@handle</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Kosha Shah</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
