@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/moodtracker/*"
+  to = "/moodtracker/index.html"
+  status = 200
